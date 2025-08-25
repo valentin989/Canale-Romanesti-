@@ -1,0 +1,5 @@
+#EXTM3U
+
+#EXTM3U
+#EXTINF:-1 tvg-id="PrimaSport1" tvg-name="Prima Sport 1" tvg-logo="https://upload.wikimedia.org/wikipedia/ro/f/f7/Prima_Sport_logo.png" group-title="Sport",Prima Sport 1
+https://p13.magicplaces.eu/primasport1hd/video.m3u8?token=e497fab3c76589c22bba904ab19b0d8f24292f6a-38785011c638f1b7d4fa95c57f99ccc1-1756133615-1756122815&remote=no_check_ip
