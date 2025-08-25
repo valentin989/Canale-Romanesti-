@@ -1,3 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="PrimaSport1" tvg-name="Prima Sport 1" tvg-logo="https://i.imgur.com/ahQ5x2I.png" group-title="Sport",Prima Sport 1
 https://p13.magicplaces.eu/primasport1hd/video.m3u8?token=e497fab3c76589c22bba904ab19b0d8f24292f6a-38785011c638f1b7d4fa95c57f99ccc1-1756133615-1756122815&remote=no_check_ip
+#EXTINF:-1 tvg-id="PrimaSport2" tvg-name="Prima Sport 2" tvg-logo="https://i.imgur.com/LIdGzF0.png" group-title="Sport",Prima Sport 2
+https://p13.magicplaces.eu/primasport2sd/video.m3u8?token=ea7b885442076808700dba45450bd20b1fb956ab-87ec036df6994d2d7d5b68da4d1ee1bb-1756134438-1756123638&remote=no_check_ip
+
